@@ -648,3 +648,9 @@ body.is-zen main,body.is-zen .nav{opacity:0;pointer-events:none}
 .side3d--r{right:3vw}
 .side3d--l{left:-40px}.side3d--r{right:-40px}
 .side3d{top:70px}
+/* no play circle on cards; a bit more air between sections */
+.card::before{display:none!important}
+.section{padding:112px 0}
+.section--tight{padding:56px 0 112px}
+#price{padding-bottom:120px}
+@media (max-width:640px){.section{padding:72px 0}.section--tight{padding:32px 0 72px}}

@@ -1,264 +1,308 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Портфолио — Монтаж и визуальная упаковка</title>
-    <meta name="description" content="Видеомонтаж и визуальный продакшн для брендов, коммерции и экспертов. Удержание внимания и эстетика.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FrameLords — монтаж Reels и Shorts, которые досматривают</title>
+<meta name="description" content="Монтаж вертикальных роликов для экспертов, подкастов и бизнеса: история, ритм, субтитры, моушен и звук. Пишите в Telegram @Ra1m888.">
+<meta property="og:title" content="FrameLords — монтаж Reels и Shorts">
+<meta property="og:description" content="Ролики, которые досматривают до конца. Подкасты, эксперты, бизнес.">
+<meta property="og:image" content="assets/reels/instagram.jpg">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="nav" id="nav">
-        <div class="nav__container">
-            <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="nav__logo">FrameLords</a>
-            <div class="nav__links">
-                <a href="#works" class="nav__link">Работы</a>
-                <a href="#results" class="nav__link">Кейсы</a>
-                <a href="#why-me" class="nav__link">Подход</a>
-                <a href="#contact" class="nav__link nav__link--cta">Связаться</a>
-            </div>
-            <button class="nav__burger" id="nav-burger" aria-label="Открыть меню">
-                <span></span><span></span>
-            </button>
-        </div>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <nav class="nav__links">
+      <a href="#works">Работы</a>
+      <a href="#process">Как работаю</a>
+      <a href="#price">Цены</a>
+      <a href="#contact">Написать</a>
     </nav>
+  </div>
+</header>
 
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobile-menu">
-        <div class="mobile-menu__links">
-            <a href="#works" class="mobile-menu__link">Работы</a>
-            <a href="#results" class="mobile-menu__link">Кейсы</a>
-            <a href="#why-me" class="mobile-menu__link">Подход</a>
-            <a href="#contact" class="mobile-menu__link mobile-menu__link--cta">Связаться</a>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="pill reveal"><i></i>Принимаю новые проекты</p>
+        <h1 class="hero__title reveal">Монтаж, который<br><em>досматривают</em></h1>
+        <p class="hero__sub reveal">Reels и Shorts для экспертов, подкастов и бизнеса. Нахожу сильную историю, убираю всё лишнее, добавляю ритм, субтитры, графику и звук.</p>
+        <div class="hero__cta reveal">
+          <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="btn">Обсудить ролик
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#works" class="btn btn--ghost">Смотреть работы</a>
         </div>
+        <ul class="hero__feats reveal">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Субтитры точно в слово</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Музыка и звук</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Правки включены</li>
+        </ul>
+      </div>
+
+      <div class="stack" id="stack" aria-hidden="true">
+        <div class="phone phone--l"><video src="assets/reels/podcast.mp4" poster="assets/reels/podcast.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="phone phone--r"><video src="assets/reels/ortoped.mp4" poster="assets/reels/ortoped.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="phone phone--c"><video src="assets/reels/instagram.mp4" poster="assets/reels/instagram.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+        <div class="chip chip--a"><span class="chip__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7c3.2 3.6 6 7.2 6 10.8a6 6 0 0 1-12 0c0-3.6 2.8-7.2 6-10.8Z"/></svg></span><span><b>Цвет</b>кино-картинка</span></div>
+        <div class="chip chip--b"><span class="chip__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span><b>Моушен</b>графика по смыслу</span></div>
+      </div>
     </div>
+  </section>
 
-    <!-- Hero -->
-    <section class="hero" id="hero">
-        <div class="hero__glow"></div>
-        <div class="container">
-            <div class="hero__content">
-                <div class="hero__badge"><span class="hero__badge-dot"></span>Открыт к новым проектам</div>
-                <h1 class="hero__title">Монтаж видео,<br><span class="hero__title-dim">которые удерживают</span><br>внимание</h1>
-                <p class="hero__subtitle">Визуальная упаковка и ритмичный монтаж для брендов, коммерции и экспертов. Чистая эстетика без лишнего шума.</p>
-                <div class="hero__actions">
-                    <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="btn btn--primary" id="hero-cta">
-                        Обсудить проект
-                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    </a>
-                    <a href="#works" class="btn btn--ghost" id="hero-works">Смотреть работы</a>
-                </div>
-            </div>
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Подкасты</span><span>Эксперты</span><span>Недвижимость</span><span>Авто</span><span>Медицина</span><span>Еда</span><span>Фитнес</span><span>Психология</span>
+      <span>Подкасты</span><span>Эксперты</span><span>Недвижимость</span><span>Авто</span><span>Медицина</span><span>Еда</span><span>Фитнес</span><span>Психология</span>
+    </div>
+  </div>
+
+  <!-- WORKS -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <p class="label">Портфолио</p>
+        <h2 class="h2">Избранные работы</h2>
+      </div>
+    </div>
+    <div class="reel reveal" id="rail">
+      <div class="reel__track">
+        <button class="card" data-i="0"><video src="assets/reels/instagram.mp4" poster="assets/reels/instagram.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="1"><video src="assets/reels/ortoped.mp4" poster="assets/reels/ortoped.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:17</span></button>
+        <button class="card" data-i="2"><video src="assets/reels/zemlya.mp4" poster="assets/reels/zemlya.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="3"><video src="assets/reels/stroyka.mp4" poster="assets/reels/stroyka.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="4"><video src="assets/reels/auto.mp4" poster="assets/reels/auto.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:50</span></button>
+        <button class="card" data-i="5"><video src="assets/reels/podcast.mp4" poster="assets/reels/podcast.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:23</span></button>
+        <button class="card" data-i="6"><video src="assets/reels/syrniki.mp4" poster="assets/reels/syrniki.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:37</span></button>
+        <button class="card" data-i="7"><video src="assets/reels/gym.mp4" poster="assets/reels/gym.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:29</span></button>
+        <button class="card" data-i="0" aria-hidden="true" tabindex="-1"><video src="assets/reels/instagram.mp4" poster="assets/reels/instagram.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="1" aria-hidden="true" tabindex="-1"><video src="assets/reels/ortoped.mp4" poster="assets/reels/ortoped.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:17</span></button>
+        <button class="card" data-i="2" aria-hidden="true" tabindex="-1"><video src="assets/reels/zemlya.mp4" poster="assets/reels/zemlya.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="3" aria-hidden="true" tabindex="-1"><video src="assets/reels/stroyka.mp4" poster="assets/reels/stroyka.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:21</span></button>
+        <button class="card" data-i="4" aria-hidden="true" tabindex="-1"><video src="assets/reels/auto.mp4" poster="assets/reels/auto.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:50</span></button>
+        <button class="card" data-i="5" aria-hidden="true" tabindex="-1"><video src="assets/reels/podcast.mp4" poster="assets/reels/podcast.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:23</span></button>
+        <button class="card" data-i="6" aria-hidden="true" tabindex="-1"><video src="assets/reels/syrniki.mp4" poster="assets/reels/syrniki.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:37</span></button>
+        <button class="card" data-i="7" aria-hidden="true" tabindex="-1"><video src="assets/reels/gym.mp4" poster="assets/reels/gym.jpg" muted loop playsinline preload="none"></video><span class="card__time">▶ 0:29</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="section section--tight" id="who">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <p class="label">Для кого</p>
+        <h2 class="h2">С кем я работаю</h2>
+        <p class="lead">Подстраиваю подачу под вашу нишу и вашу аудиторию.</p>
+      </div>
+      <div class="who">
+        <article class="who__card reveal">
+          <div class="who__stage"><div class="who__ico"><svg viewBox="0 0 200 200" aria-hidden="true"><g stroke="#16182a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52 118C44 60 66 26 102 26c38 0 56 30 52 78l2 82h-28V112H60z" fill="#ffd36b"/>
+<path d="M36 196c2-30 26-46 64-46s62 16 64 46z" fill="#a9c9ff"/>
+<path d="M78 152q22 18 44 0" fill="none" stroke="#fff" stroke-width="7"/>
+<path d="M78 152q22 18 44 0" fill="none"/>
+<path d="M88 124h24v30H88z" fill="#f3c393"/>
+<circle cx="58" cy="106" r="10" fill="#f8cfa0"/><circle cx="142" cy="106" r="10" fill="#f8cfa0"/>
+<ellipse cx="100" cy="100" rx="42" ry="47" fill="#fbd9ad"/>
+<path d="M58 96c-2-40 22-62 50-62 30 0 46 24 44 62v26c-6-30-30-50-62-56-10 10-20 20-32 30z" fill="#ffd36b"/>
+<path d="M144 100h10l2 86h-14z" fill="#ffd36b"/>
+<circle cx="84" cy="106" r="13" fill="#fff" fill-opacity=".35"/><circle cx="116" cy="106" r="13" fill="#fff" fill-opacity=".35"/>
+<path d="M97 105h6" fill="none"/>
+<path d="M90 124q10 8 20 0" fill="none"/>
+</g>
+<circle cx="84" cy="106" r="3.8" fill="#16182a"/><circle cx="116" cy="106" r="3.8" fill="#16182a"/>
+<circle cx="74" cy="120" r="5" fill="#ff9d8a" opacity=".5"/><circle cx="126" cy="120" r="5" fill="#ff9d8a" opacity=".5"/></svg></div></div>
+          <div class="who__body">
+            <p class="who__role">Эксперты и блогеры</p>
+            <h3 class="who__title">Ваша экспертиза — коротко и цепко</h3>
+            <p class="who__quote">«Хочу, чтобы мои мысли досматривали, а не листали на второй секунде»</p>
+            <div class="who__tags"><span>Психологи</span><span>Врачи</span><span>Коучи</span></div>
+          </div>
+        </article>
+        <article class="who__card reveal">
+          <div class="who__stage"><div class="who__ico"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
+<linearGradient id="mmC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#232b3b"/><stop offset=".16" stop-color="#8e9bb0"/><stop offset=".32" stop-color="#ffffff"/><stop offset=".44" stop-color="#c4cddb"/><stop offset=".6" stop-color="#4a566b"/><stop offset=".8" stop-color="#b3bfd0"/><stop offset="1" stop-color="#2a3344"/></linearGradient>
+<linearGradient id="mmS" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2c3547"/><stop offset=".35" stop-color="#f2f6fc"/><stop offset=".6" stop-color="#6b778c"/><stop offset="1" stop-color="#1d2433"/></linearGradient>
+<linearGradient id="mmB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#b9c3d3"/><stop offset=".36" stop-color="#eef3fb"/><stop offset=".5" stop-color="#5d6a80"/><stop offset=".62" stop-color="#2c3547"/><stop offset=".78" stop-color="#9aa8be"/><stop offset="1" stop-color="#e3e9f3"/></linearGradient></defs>
+<path d="M58 92a42 42 0 0 0 84 0" stroke="#0b0f1a" stroke-width="12" fill="none" stroke-linecap="round" transform="translate(0 3)"/>
+<path d="M58 92a42 42 0 0 0 84 0" stroke="url(#mmS)" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="94" y="132" width="12" height="28" fill="url(#mmS)"/>
+<ellipse cx="100" cy="167" rx="34" ry="10" fill="#0b0f1a"/><ellipse cx="100" cy="162" rx="34" ry="10" fill="url(#mmB)"/><ellipse cx="92" cy="159" rx="18" ry="3" fill="#fff" opacity=".7"/>
+<rect x="72" y="22" width="56" height="100" rx="28" fill="url(#mmC)"/>
+<g stroke="#141a26" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round"><path d="M78 40h44M76 50h48M76 60h48M76 70h48M76 80h48M78 90h44"/></g>
+<rect x="72" y="98" width="56" height="5" fill="#141a26" opacity=".6"/>
+<rect x="72" y="22" width="56" height="100" rx="28" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/>
+<path d="M89 30q-7 8-7 24" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div></div>
+          <div class="who__body">
+            <p class="who__role">Подкасты и интервью</p>
+            <h3 class="who__title">Час выпуска — в сильные истории</h3>
+            <p class="who__quote">«Нужны короткие ролики с самыми сильными моментами выпуска»</p>
+            <div class="who__tags"><span>Подкасты</span><span>Интервью</span><span>Эфиры</span></div>
+          </div>
+        </article>
+        <article class="who__card reveal">
+          <div class="who__stage"><div class="who__ico"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
+<linearGradient id="mcF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#aab6c8"/><stop offset=".55" stop-color="#e6ecf5"/><stop offset=".8" stop-color="#58647a"/><stop offset="1" stop-color="#8794aa"/></linearGradient>
+<linearGradient id="mcS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b778c"/><stop offset=".5" stop-color="#262e3e"/><stop offset="1" stop-color="#454f63"/></linearGradient>
+<linearGradient id="mcT" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c3ccda"/></linearGradient>
+<linearGradient id="mcA" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".18" stop-color="#b9c3d3"/><stop offset=".36" stop-color="#eef3fb"/><stop offset=".5" stop-color="#5d6a80"/><stop offset=".62" stop-color="#2c3547"/><stop offset=".78" stop-color="#9aa8be"/><stop offset="1" stop-color="#e3e9f3"/></linearGradient></defs>
+<ellipse cx="104" cy="174" rx="76" ry="9" fill="#020611" opacity=".6"/>
+<g><path d="M36 120l18-8 18 8v50l-18 8-18-8z" fill="url(#mcS)"/><path d="M36 120l18 8v50l-18-8z" fill="url(#mcF)"/><path d="M36 120l18-8 18 8-18 8z" fill="url(#mcT)"/><path d="M54 128v50" stroke="#fff" stroke-opacity=".7" stroke-width="1"/></g><g><path d="M82 92l18-8 18 8v78l-18 8-18-8z" fill="url(#mcS)"/><path d="M82 92l18 8v78l-18-8z" fill="url(#mcF)"/><path d="M82 92l18-8 18 8-18 8z" fill="url(#mcT)"/><path d="M100 100v78" stroke="#fff" stroke-opacity=".7" stroke-width="1"/></g><g><path d="M128 60l18-8 18 8v110l-18 8-18-8z" fill="url(#mcS)"/><path d="M128 60l18 8v110l-18-8z" fill="url(#mcF)"/><path d="M128 60l18-8 18 8-18 8z" fill="url(#mcT)"/><path d="M146 68v110" stroke="#fff" stroke-opacity=".7" stroke-width="1"/></g>
+<path d="M30 96q40-10 70-38t62-34" stroke="#0b0f1a" stroke-width="11" fill="none" stroke-linecap="round" opacity=".6" transform="translate(2 4)"/>
+<path d="M30 96q40-10 70-38t62-34" stroke="url(#mcA)" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M150 14l26 6-16 20z" fill="url(#mcA)"/></svg></div></div>
+          <div class="who__body">
+            <p class="who__role">Бизнес</p>
+            <h3 class="who__title">Ролики, которые приводят заявки</h3>
+            <p class="who__quote">«Мне нужны клиенты, а не просто красивое видео про компанию»</p>
+            <div class="who__tags"><span>Недвижимость</span><span>Авто</span><span>Еда</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section--3d" id="process">
+    <div class="side3d side3d--l" data-obj="clap" aria-hidden="true"></div>
+    <div class="side3d side3d--r" data-obj="reel" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <p class="label">Как работаю</p>
+        <h2 class="h2">Четыре шага до&nbsp;ролика</h2>
+        <p class="lead">Вы присылаете видео. Всё остальное делаю я.</p>
+      </div>
+      <ol class="steps v-c">
+        <li class="step reveal">
+          <div class="step__top"><span class="step__dot">01</span></div>
+          <div class="step__card tilt">
+            <span class="step__bg" aria-hidden="true">01</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5" /><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" /></svg></div>
+            <h3>Исходник</h3>
+            <p>Присылаете видео или ссылку на выпуск. Пишете, для кого ролик и что он должен сделать.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step__top"><span class="step__dot">02</span></div>
+          <div class="step__card tilt">
+            <span class="step__bg" aria-hidden="true">02</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3" /><circle cx="6" cy="18" r="3" /><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12" /></svg></div>
+            <h3>История</h3>
+            <p>Нахожу одну законченную мысль с сильным началом. Убираю паузы, оговорки и вдохи.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step__top"><span class="step__dot">03</span></div>
+          <div class="step__card tilt">
+            <span class="step__bg" aria-hidden="true">03</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" /><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" /></svg></div>
+            <h3>Упаковка</h3>
+            <p>Субтитры, заголовки, моушен, картинки по смыслу, музыка и звук.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step__top"><span class="step__dot">04</span></div>
+          <div class="step__card tilt">
+            <span class="step__bg" aria-hidden="true">04</span>
+            <div class="step__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></div>
+            <h3>Готово</h3>
+            <p>Показываю результат, вношу правки и отдаю файл 1080×1920.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="section" id="price">
+    <div class="wrap">
+      <div class="head head--row reveal">
+        <div>
+          <p class="label">Цены</p>
+          <h2 class="h2">Просто и честно</h2>
         </div>
-        <div class="hero__scroll"><div class="hero__scroll-line"></div></div>
-    </section>
-
-    <!-- Works -->
-    <section class="works" id="works">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-label">Портфолио</span>
-                <h2 class="section-title">Избранные работы</h2>
-                <p class="section-subtitle">Нажми на превью, чтобы включить звук и посмотреть ролик</p>
-            </div>
-            <div class="works__tabs" data-animate>
-                <button class="works__tab active" data-target="vertical">Вертикальные (9:16)</button>
-                <button class="works__tab" data-target="horizontal">Горизонтальные (16:9)</button>
-            </div>
-
-            <!-- Vertical Grid -->
-            <div class="works__grid works__grid--vertical active" id="vertical-works">
-                <div class="works__item" data-animate>
-                    <div class="works__video-wrap">
-                        <video src="assets/work1.mp4" playsinline muted loop preload="metadata"></video>
-                        <div class="works__play-overlay">
-                            <div class="works__play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 5V19L19 12L8 5Z" fill="currentColor"/></svg></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="works__item" data-animate>
-                    <div class="works__video-wrap">
-                        <video src="assets/work2.mp4" playsinline muted loop preload="metadata"></video>
-                        <div class="works__play-overlay">
-                            <div class="works__play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 5V19L19 12L8 5Z" fill="currentColor"/></svg></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="works__item" data-animate>
-                    <div class="works__video-wrap">
-                        <video src="assets/work3.mp4" playsinline muted loop preload="metadata"></video>
-                        <div class="works__play-overlay">
-                            <div class="works__play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 5V19L19 12L8 5Z" fill="currentColor"/></svg></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Horizontal Grid -->
-            <div class="works__grid works__grid--horizontal" id="horizontal-works" style="display: none;">
-                <div class="works__item" data-animate>
-                    <div class="works__video-wrap works__video-wrap--horizontal">
-                        <video src="assets/horizontal1.mp4" playsinline muted loop preload="metadata"></video>
-                        <div class="works__play-overlay">
-                            <div class="works__play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 5V19L19 12L8 5Z" fill="currentColor"/></svg></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="works__item" data-animate>
-                    <div class="works__video-wrap works__video-wrap--horizontal">
-                        <video src="assets/horizontal2.mp4" playsinline muted loop preload="metadata"></video>
-                        <div class="works__play-overlay">
-                            <div class="works__play-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 5V19L19 12L8 5Z" fill="currentColor"/></svg></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="cur" role="tablist" aria-label="Валюта">
+          <button class="cur__btn is-on" data-cur="rub">₽ Рубли</button>
+          <button class="cur__btn" data-cur="kzt">₸ Тенге</button>
+          <button class="cur__btn" data-cur="usd">$ Доллары</button>
         </div>
-    </section>
-
-    <!-- Cases -->
-    <!--
-    <section class="cases" id="results">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-label">Кейсы</span>
-                <h2 class="section-title">Результат, а не просто склейки</h2>
-                <p class="section-subtitle">Проекты с фокусом на удержание, визуал и конверсию</p>
-            </div>
-
-            <div class="cases__list">
-                <!-- Case 1 -->
-    <!--
-                <div class="case" data-animate>
-                    <div class="case__header">
-                        <div class="case__header-left">
-                            <span class="case__icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                            </span>
-                            <div>
-                                <h3 class="case__name">Название проекта / Бренда 1</h3>
-                                <span class="case__subs">Ниша: Коммерция / Недвижимость</span>
-                            </div>
-                        </div>
-                        <div class="case__stat-badge">
-                            <span class="case__stat-value">100K+</span>
-                            <span class="case__stat-label">просмотров</span>
-                        </div>
-                    </div>
-                    <div class="case__content">
-                        <div class="case__block">
-                            <span class="case__label">Задача</span>
-                            <p class="case__text">Упаковать продукт в премиальную визуальную подачу и удержать внимание с первых 2 секунд.</p>
-                        </div>
-                        <div class="case__divider"></div>
-                        <div class="case__block">
-                            <span class="case__label case__label--result">Результат</span>
-                            <p class="case__text">Выстроен единый визуальный стиль, чистая графика и саунд-дизайн, что повысило досматриваемость и вовлечение.</p>
-                        </div>
-                    </div>
-                    <div class="case__links">
-                        <a href="#" target="_blank" rel="noopener" class="case__link-btn">Смотреть ролик <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
-                    </div>
-                </div>
-
-                <!-- Case 2 -->
-    <!--
-                <div class="case" data-animate>
-                    <div class="case__header">
-                        <div class="case__header-left">
-                            <span class="case__icon">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-                            </span>
-                            <div>
-                                <h3 class="case__name">Название проекта 2</h3>
-                                <span class="case__subs">Формат: Shorts / Reels / Подкасты</span>
-                            </div>
-                        </div>
-                        <div class="case__stat-badge">
-                            <span class="case__stat-value">Высокое</span>
-                            <span class="case__stat-label">удержание</span>
-                        </div>
-                    </div>
-                    <div class="case__content">
-                        <div class="case__block">
-                            <span class="case__label">Задача</span>
-                            <p class="case__text">Найти сильные смысловые хуки из длинного материала и собрать динамичные вертикальные ролики.</p>
-                        </div>
-                        <div class="case__divider"></div>
-                        <div class="case__block">
-                            <span class="case__label case__label--result">Результат</span>
-                            <p class="case__text">Точечная работа с ритмом, акцентами и типографикой без перегруза кадра.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="prices">
+        <div class="price reveal tilt">
+          <p class="price__name">Старт</p>
+          <p class="price__sum"><span data-kzt="14 000 ₸" data-rub="2 500 ₽" data-usd="$30">2 500 ₽</span><small>/ ролик</small></p>
+          <p class="price__per">от 1 до 6 роликов в месяц</p>
+          <ul><li>Попробовать, как я монтирую</li><li>1–2 ролика в неделю</li><li>Без долгих обязательств</li><li>Подходит для старта блога</li></ul>
+          <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="btn btn--ghost">Заказать</a>
         </div>
-    </section>
-    
-
-    <!-- Why Me -->
-    <section class="why-me" id="why-me">
-        <div class="container">
-            <div class="section-header" data-animate>
-                <span class="section-label">Подход</span>
-                <h2 class="section-title">Принципы работы</h2>
-                <p class="section-subtitle">Фокус на эстетике, ритме и бизнес-задаче каждого видео</p>
-            </div>
-            <div class="why-me__grid">
-                <div class="why-me__card" data-animate>
-                    <div class="why-me__card-number">01</div>
-                    <h3 class="why-me__card-title">Чистый визуал</h3>
-                    <p class="why-me__card-text">Минималистичная графика и аккуратная типографика в духе Apple — без дешёвой «каши» из эффектов.</p>
-                </div>
-                <div class="why-me__card" data-animate>
-                    <div class="why-me__card-number">02</div>
-                    <h3 class="why-me__card-title">Ритм и саунд-дизайн</h3>
-                    <p class="why-me__card-text">Каждый переход и акцент подкреплён звуком и темпом, чтобы зритель не пролистывал ролик.</p>
-                </div>
-                <div class="why-me__card" data-animate>
-                    <div class="why-me__card-number">03</div>
-                    <h3 class="why-me__card-title">Чёткие дедлайны</h3>
-                    <p class="why-me__card-text">Прозрачный процесс работы и сдача материала точно в оговорённые сроки.</p>
-                </div>
-                <div class="why-me__card" data-animate>
-                    <div class="why-me__card-number">04</div>
-                    <h3 class="why-me__card-title">Под задачу бизнеса</h3>
-                    <p class="why-me__card-text">Адаптирую подачу под нишу: коммерция, предметка, недвижимость или экспертный блог.</p>
-                </div>
-            </div>
+        <div class="price price--hot reveal tilt">
+          <p class="price__tag">Популярный</p>
+          <p class="price__name">Блог</p>
+          <p class="price__sum"><span data-kzt="13 000 ₸" data-rub="2 300 ₽" data-usd="$28">2 300 ₽</span><small>/ ролик</small></p>
+          <p class="price__per">от 7 до 14 роликов в месяц</p>
+          <ul><li>2–3 ролика в неделю</li><li>Единый стиль под ваш блог</li><li>Рубрики и серии роликов</li><li>Блог растёт стабильно</li></ul>
+          <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="btn">Заказать пакет</a>
         </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="contact__content" data-animate>
-                <img src="assets/avatar.jpg" alt="Avatar" style="width: 96px; height: 96px; border-radius: 50%; object-fit: cover; margin: 0 auto 24px auto; display: block; border: 1px solid rgba(255,255,255,0.15);">
-                <span class="section-label">Контакт</span>
-                <h2 class="section-title">Обсудить проект</h2>
-                <p class="section-subtitle">Напишите в Telegram — разберём вашу задачу и подберём формат подачи</p>
-                <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="contact__tg-btn" id="contact-telegram">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    Написать в Telegram
-                </a>
-                <p class="contact__handle">@Ra1m888</p>
-            </div>
+        <div class="price reveal tilt">
+          <p class="price__name">Под ключ</p>
+          <p class="price__sum"><span data-kzt="11 000 ₸" data-rub="2 000 ₽" data-usd="$24">2 000 ₽</span><small>/ ролик</small></p>
+          <p class="price__per">от 15 до 30 роликов в месяц</p>
+          <ul><li>Ролик почти каждый день</li><li>Сам нарезаю длинные видео и подкасты</li><li>Максимум охвата в месяц</li><li>Вы только снимаете</li></ul>
+          <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="btn btn--ghost">Обсудить</a>
         </div>
-    </section>
+      </div>
+      <p class="prices__note">В каждом пакете: субтитры, хуки, графика, музыка, чистка пауз и правки. Пакеты отличаются только количеством роликов.</p>
+    </div>
+  </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__content">
-                <span class="footer__copy">© 2026 Все права защищены</span>
-            </div>
+  <!-- CONTACT -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <div class="cta__row reveal">
+        <h2 class="cta__title">Обсудить <em>проект</em></h2>
+        <p class="cta__note">Пришлите референс или исходник — предложу, как его подать.</p>
+        <div class="cta__links">
+          <a href="https://t.me/Ra1m888" target="_blank" rel="noopener" class="cta__pill cta__pill--main tilt">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><em><small>Telegram</small>@Ra1m888</em><span>↗</span></a>
+          <a href="https://www.instagram.com/framelords/" target="_blank" rel="noopener" class="cta__pill tilt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><em><small>Instagram</small>framelords</em><span>↗</span></a>
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
+</main>
 
-    <script src="script.js"></script>
+
+<button class="zen" id="zen" aria-label="Скрыть всё и смотреть фон" title="Смотреть фон">
+  <svg class="z-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+  <svg class="z-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+</button>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb__close" id="lb-close" aria-label="Закрыть">×</button>
+  <button class="lb__nav lb__nav--prev" id="lb-prev" aria-label="Предыдущий">‹</button>
+  <video class="lb__video" id="lb-video" playsinline controls></video>
+  <button class="lb__nav lb__nav--next" id="lb-next" aria-label="Следующий">›</button>
+</div>
+
+<script src="bg.js"></script>
+  <script src="script.js"></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module" src="who3d.js"></script>
+<script type="module" src="side3d.js"></script>
 </body>
 </html>
